@@ -1,6 +1,6 @@
 """
 Project: ETS Tracker.py
-Author: Abdinoor Moallin
+Author: Abdinoor Moallin, Nicholas Guimaraes.
 Date: September 2025 - November 2025
 
 Description:
